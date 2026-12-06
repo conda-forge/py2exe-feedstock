@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.14.2.0"
+  version: "0.14.3.0"
 
 package:
   name: py2exe
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/py2exe/py2exe/archive/v${{ version }}.tar.gz
-  sha256: 78d98d395a9192e5da12931613f858b201e056e345e93ec3899b85b92e89e9e4
+  sha256: e96972a6ea595335fecea032b41d6fce7a35e1a1b016c46298c3c6914f5da6a5
 
 build:
-  number: 1
+  number: 0
   skip: not win or match(python, ">=3.15")
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
